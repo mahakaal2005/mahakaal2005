@@ -1,17 +1,17 @@
 {
   "username": "mahakaal2005",
-  "generated_at": "2026-12-05T15:32:06Z",
+  "generated_at": "2026-12-06T15:35:15Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 1434,
+  "total_contributions": 1493,
   "active_days": 183,
-  "avg_per_active_day": 7.8,
+  "avg_per_active_day": 8.2,
   "current_streak": {
-    "length": 3,
+    "length": 5,
     "start": "2026-12-02",
-    "end": "2026-12-04"
+    "end": "2026-12-06"
   },
   "longest_streak": {
     "length": 60,
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 5
-    },
-    {
       "month": "2025-12",
-      "total": 7
+      "total": 6
     },
     {
       "month": "2026-01",
@@ -73,42 +69,14 @@
     },
     {
       "month": "2026-11",
-      "total": 112
+      "total": 145
     },
     {
       "month": "2026-12",
-      "total": 3
+      "total": 35
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 5
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 1
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1507,31 +1475,31 @@
     },
     {
       "date": "2026-11-21",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-11-22",
-      "count": 1
+      "count": 2
     },
     {
       "date": "2026-11-23",
-      "count": 1
+      "count": 9
     },
     {
       "date": "2026-11-24",
-      "count": 6
+      "count": 21
     },
     {
       "date": "2026-11-25",
-      "count": 1
+      "count": 3
     },
     {
       "date": "2026-11-26",
-      "count": 1
+      "count": 5
     },
     {
       "date": "2026-11-27",
-      "count": 1
+      "count": 3
     },
     {
       "date": "2026-11-28",
@@ -1555,7 +1523,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 1
+      "count": 8
     },
     {
       "date": "2026-12-04",
@@ -1563,7 +1531,11 @@
     },
     {
       "date": "2026-12-05",
-      "count": 0
+      "count": 17
+    },
+    {
+      "date": "2026-12-06",
+      "count": 8
     }
   ]
 }
